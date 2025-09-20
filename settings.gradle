@@ -1,0 +1,30 @@
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url 'https://jitpack.io' }
+        maven { url "https://maven.aliyun.com/repository/jcenter" }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+        maven { url "https://maven.aliyun.com/repository/jcenter" }
+    }
+}
+buildscript {
+    ext {
+        retrofit_version = '2.9.0'
+    }
+    repositories {
+        mavenCentral()
+    }
+    dependencies {
+    }
+}
+rootProject.name = "8 march static"
+include ':app'

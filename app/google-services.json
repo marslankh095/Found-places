@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "598819238298",
+    "project_id": "staticmarch825",
+    "storage_bucket": "staticmarch825.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:598819238298:android:a1017891b5aab72b1aca23",
+        "android_client_info": {
+          "package_name": "a.p.a8marchstatic"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFQLSPUf6TuS1GRUNKZX-mbs-3nriJNdg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
